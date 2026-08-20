@@ -1,0 +1,13 @@
+# File hasil kompilasi Arduino
+*.ino.with_bootloader.hex
+*.hex
+*.elf
+*.bin
+
+# Folder temporary dari Arduino IDE
+.build/
+.vscode/
+
+# File sistem
+.DS_Store
+Thumbs.db
